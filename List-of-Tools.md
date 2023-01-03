@@ -7,7 +7,7 @@ This is a list of the tools used in the translation process:
 - psx-Vram-SDL
 - TOC Changer (might be needed)
 
-### Digimon Wrold Specific Tools
+### Digimon World Specific Tools
 - DW Font editor
 - DW Script Decoder
 - TextDWconverter
