@@ -1,3 +1,3 @@
 Welcome to the DigimonWorld-Translation-set wiki!
 
-Totally not finished.
+WIP for some time ^^u
