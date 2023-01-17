@@ -8,5 +8,6 @@ If you want to translate the game to your language, here are your answers! I **s
 There might be some mistakes, as it is not proofreaded yet! if you find anything wrong tell me and i'll fix it asap!
 
 You can find me at the Digimon Modding Community (DMC) Discord : https://discord.gg/cb5AuxU6su
+
 And also on twitter: https://twitter.com/uzu_henry
 
